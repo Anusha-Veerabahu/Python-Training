@@ -1,0 +1,11 @@
+name = input()
+mark1 = int(input())
+mark2 = int(input())
+mark3 = int(input())
+mark4 = int(input())
+mark5 = int(input())
+total = mark1 + mark2 + mark3 + mark4 + mark5
+average = total/5
+print("Student Name:",name)
+print("Total Marks:",total)
+print("Average Marks: {:.2f}".format(average))
