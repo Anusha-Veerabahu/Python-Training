@@ -1,0 +1,2 @@
+ch = input().strip().replace("'", "").replace('"', '')
+print(int(ch))
