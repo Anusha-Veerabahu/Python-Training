@@ -1,0 +1,6 @@
+num1 = float(input())
+num2 = float(input())
+
+print("Total Bill:", num1 + num2)
+print("Higher Price:", max(num1, num2))
+print("Lower Price:", min(num1, num2))
