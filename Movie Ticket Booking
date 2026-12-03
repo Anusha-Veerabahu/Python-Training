@@ -1,0 +1,13 @@
+age = int(input())
+tic_cost = float(input())
+if age < 12:
+  discount = tic_cost * 0.50
+elif age <= 25:
+  discount = tic_cost * 0.20
+elif age < 60:
+  discount = 0
+else:
+  discount = tic_cost * 0.30
+final_tic = tic_cost - discount
+print(f"Discount: Rs. {discount:.1f}")
+print(f"Final Ticket Price: Rs. {final_tic:.1f}")
