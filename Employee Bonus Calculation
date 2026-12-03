@@ -1,0 +1,13 @@
+salary = float(input())
+exp = int(input())
+if exp > 10:
+  bonus = salary * 20 / 100
+elif exp >= 6:
+  bonus = salary * 15 / 100
+elif exp >= 3:
+  bonus = salary * 10 / 100
+else:
+  bonus = salary * 5 / 100
+final_salary = salary + bonus
+print("Bonus: Rs.", bonus)
+print("Final Salary: Rs.", final_salary)
