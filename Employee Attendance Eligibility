@@ -1,0 +1,12 @@
+total = int(input())
+present = int(input())
+per = (present / total) * 100
+print(f"Attendance Percentage: {per:.2f}%")
+if per >= 95:
+    print("Excellent Attendance")
+elif per >= 85:
+    print("Good Attendance")
+elif per >= 75:
+    print("Eligible for Examination")
+else:
+    print("Not Eligible")
