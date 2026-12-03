@@ -1,0 +1,12 @@
+amt = float(input())
+if amt > 10000:
+  discount = amt * 0.20
+elif amt >= 5000:
+  discount = amt * 0.10
+elif amt >= 2000:
+  discount = amt * 0.05
+else:
+  discount = 0
+final_bill = amt - discount
+print(f"Discount Amount: {discount:.2f}")
+print(f"Final Bill: {final_bill:.2f}")
