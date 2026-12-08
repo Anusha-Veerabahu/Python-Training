@@ -1,0 +1,12 @@
+pin = input()
+if len(pin) == 4 and pin.isdigit():
+    digits = [int(x) for x in pin]
+    if (len(set(digits)) != 1 and
+        digits[0] + digits[1] != digits[2] + digits[3] and
+        any(d % 2 == 0 for d in digits) and
+        any(d % 2 != 0 for d in digits)):
+        print("Secure PIN")
+    else:
+        print("Weak PIN")
+else:
+    print("Weak PIN")
