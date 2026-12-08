@@ -1,0 +1,26 @@
+total_floors = int(input())
+floor = int(input())
+passengers = int(input())
+weights = list(map(int, input().split()))
+total_weight = sum(weights)
+print("Total Weight:", total_weight, "kg")
+if total_weight > 500:
+    print("Lift Status: Overloaded")
+    print("Lift Movement: Not Allowed")
+else:
+    print("Lift Status: Approved")
+    n = int(input())
+    commands = input().split()
+    for cmd in commands:
+        if cmd == 'U':
+            if floor < total_floors - 1:
+                floor += 1
+            else:
+                print("Invalid Movement: Maximum Floor Reached")
+        elif cmd == 'D':
+            if floor > 0:
+                floor -= 1
+            else:
+                print("Invalid Movement: Ground Floor Reached")
+
+    print("Final Floor:", floor)
