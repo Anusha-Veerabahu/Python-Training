@@ -1,0 +1,6 @@
+s=input()
+length=0
+for i in s:
+  length+=1
+  num=length//2
+print(s[0],s[num],s[length-1])
