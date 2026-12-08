@@ -1,0 +1,16 @@
+n = input()
+if len(n) == 6 and n.isdigit():
+    digits = [int(x) for x in n]
+    digit_sum = sum(digits)
+    even_count = 0
+    for d in digits:
+        if d % 2 == 0:
+            even_count += 1
+    if (digit_sum % 3 == 0 and
+        digits[0] != digits[-1] and
+        even_count >= 2):
+        print("Valid Transaction ID")
+    else:
+        print("Invalid Transaction ID")
+else:
+    print("Invalid Transaction ID")
