@@ -1,0 +1,11 @@
+s=input()
+vowels_set = {'a','e','i','o','u'}
+vowels=0
+consonants=0
+for char in s.lower():
+  if char in vowels_set:
+    vowels += 1
+  elif "a" <= char <= "z":
+    consonants+=1
+print(vowels,consonants)
+  
