@@ -1,0 +1,5 @@
+words = input().split()
+i = []
+for word in words:
+    i.append(word[0].upper())
+print('.'.join(i))
