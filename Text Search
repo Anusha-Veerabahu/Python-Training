@@ -1,0 +1,19 @@
+paragraph = input().lower()
+word = input().lower()
+count = 0
+current = ""
+for ch in paragraph:
+    if ch.isalnum():
+        current += ch
+    else:
+        if current == word:
+            count += 1
+        current = ""
+if current == word:
+    count += 1
+if count > 0:
+    print("Found: Yes")
+else:
+    print("Found: No")
+
+print("Occurrences:", count)
